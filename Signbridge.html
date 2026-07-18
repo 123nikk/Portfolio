@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SignBridge Project</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#111827;
+padding:20px;
+text-align:center;
+font-size:30px;
+color:#38bdf8;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+h2{
+color:#38bdf8;
+margin-top:40px;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+line-height:32px;
+}
+
+.tech{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+}
+
+.tech span{
+background:#1e293b;
+padding:12px 20px;
+border-radius:25px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+transition:.4s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+.button{
+display:inline-block;
+margin-top:40px;
+padding:15px 35px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+
+.button:hover{
+background:#0ea5e9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+🚀 SignBridge Project
+
+</header>
+
+<div class="container">
+
+<h2>About Project</h2>
+
+<p>
+
+SignBridge is a Sign Language Learning Platform developed to help users
+learn sign language using video clips with an image-based fallback system.
+
+The application supports text-to-sign conversion, quiz mode,
+prediction, and performance evaluation.
+
+</p>
+
+<h2>Technologies Used</h2>
+
+<div class="tech">
+
+<span>Python</span>
+
+<span>Streamlit</span>
+
+<span>TensorFlow</span>
+
+<span>OpenCV</span>
+
+<span>MediaPipe</span>
+
+<span>NumPy</span>
+
+</div>
+
+<h2>Project Screenshots</h2>
+
+<div class="gallery">
+
+<img src="images/signbridge-home.png">
+
+<img src="images/text-sign.png">
+
+<img src="images/quiz.png">
+
+</div>
+
+<a href="index.html" class="button">
+
+⬅ Back to Portfolio
+
+</a>
+
+</div>
+
+</body>
+
+</html>
